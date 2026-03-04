@@ -1,5 +1,9 @@
-body {
-    background-color: black !important;
+html {
+    background: black !important;
+}
+
+#container {
+    background: black !important;
 }
 
 h1 {
