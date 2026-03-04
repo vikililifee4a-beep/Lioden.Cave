@@ -1,12 +1,4 @@
-html {
-    background: 0A0908 !important;
-}
-
-#container {
-    background: 0A0908 !important;
-}
-
-h1 {
-    color: crimson !important;
-    text-align: center;
+* {
+    background: black !important;
+    color: white !important;
 }
